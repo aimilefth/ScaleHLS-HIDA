@@ -1,0 +1,27 @@
+{
+    "frequency": "100MHz",
+    "100MHz": {
+      "fadd": 4,
+      "fmul": 3,
+      "fdiv": 15,
+      "fcmp": 1,
+      "fexp": 8
+    },
+    "dsp_usage": {
+      "fadd": 2,
+      "fmul": 3,
+      "fdiv": 0,
+      "fcmp": 0,
+      "fexp": 7
+    },
+    "dsp": 220,
+    "bram": 280,
+    "output_num": 30,
+    "max_init_parallel": 32,
+    "max_expl_parallel": 1024,
+    "max_loop_parallel": 128,
+    "max_iter_num": 30,
+    "max_distance": 3.0,
+    "directive_only": false,
+    "resource_constr": true
+  }
